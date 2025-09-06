@@ -1,0 +1,68 @@
+.jumbotron{
+    width:100%;
+    }
+    
+    .content {
+        margin: 5px;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    
+    
+    
+    .title a {
+        color: #00a36f;
+        text-decoration: none;
+    }
+    
+    
+    .post {
+        flex: 20%;
+        padding: 10px;
+        margin: 5px;
+        background-color: #f3f3f3;
+        inline-size: 100%;
+    }
+    
+    .game-icon{
+    /*width:160px; height:90px;margin:5px;text-indent:-9999px;*/
+    width:160px; height:90px;margin:5px;
+    }
+    
+    .game-icon span{
+    display:none;
+    }
+    
+    .game-icon img{
+    width:100%;
+    height:100%;
+    }
+    
+    .game-icon.ready{
+    cursor:pointer;
+    }
+    
+    .game-icon.notready{
+    cursor:help;
+    filter:blur(2px) opacity(0.6) brightness(0.7);
+    }
+    
+    .input-group{
+    margin: 10px;
+    }
+    .btn-group .btn{
+    margin: 5px;
+    }
+    
+    
+    .history dd sub.pos{
+    display:none;
+    }
+    
+    .badge{
+    color:#D00;
+    background-color:#FF0;
+    }
+    
